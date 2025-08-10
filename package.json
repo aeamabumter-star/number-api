@@ -1,0 +1,16 @@
+{
+  "name": "numbers-api",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "express": "^4.21.2",
+    "node-fetch": "^3.3.2",
+    "winston": "^3.17.0"
+  }
+}
